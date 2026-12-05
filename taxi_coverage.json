@@ -1,0 +1,527 @@
+{
+  "version": 1,
+  "lastVerified": "2026-12-05",
+  "about": "Ride-hailing apps by country, as their own official pages list them. Countries are named as in OurAirports (the TRAVIC airport directory). Russian services are excluded everywhere. A country not listed has no confirmed service.",
+  "services": {
+    "uber": {
+      "name": "Uber",
+      "scheme": "uber",
+      "iosAppId": "368677368",
+      "androidPackage": "com.ubercab",
+      "ride": "uber://?action=setPickup&pickup=my_location&dropoff%5Bformatted_address%5D={address}",
+      "sources": [
+        "https://developer.uber.com/docs/riders/ride-requests/tutorials/deep-links/introduction",
+        "https://www.uber.com/global/en/cities/"
+      ]
+    },
+    "bolt": {
+      "name": "Bolt",
+      "scheme": null,
+      "iosAppId": "675033630",
+      "androidPackage": "ee.mtakso.client",
+      "ride": null,
+      "note": "No official deep link documented: opens the store page (Open there when installed).",
+      "sources": [
+        "https://bolt.eu/en/cities/",
+        "https://apps.apple.com/app/id675033630"
+      ]
+    },
+    "grab": {
+      "name": "Grab",
+      "scheme": "grab",
+      "iosAppId": "647268330",
+      "androidPackage": "com.grabtaxi.passenger",
+      "ride": "grab://open?screenType=BOOKING",
+      "note": "Booking screen as linked from grab.com; no documented drop-off parameter.",
+      "sources": [
+        "https://www.grab.com/sg/transport/",
+        "https://www.grab.com/sg/locations/"
+      ]
+    },
+    "indrive": {
+      "name": "inDrive",
+      "scheme": "indriver",
+      "iosAppId": "780125801",
+      "androidPackage": "sinet.startup.inDriver",
+      "ride": "indriver://open/client/appcity",
+      "note": "City rides screen as linked from indrive.com; no documented destination parameter. Riders offer their own fare.",
+      "sources": [
+        "https://indrive.com/en/help/about-indrive/where-is-indrive-available",
+        "https://indrive.com/en/company"
+      ]
+    },
+    "lyft": {
+      "name": "Lyft",
+      "scheme": "lyft",
+      "iosAppId": "529379082",
+      "androidPackage": null,
+      "ride": "lyft://ridetype?id=lyft",
+      "note": "Lyft's SDK takes the destination as coordinates only: the app opens without it.",
+      "sources": [
+        "https://github.com/lyft/lyft-iOS-sdk/blob/master/Sources/LyftUI/LyftDeepLink.swift",
+        "https://www.lyft.com/rider/cities"
+      ]
+    },
+    "cabify": {
+      "name": "Cabify",
+      "scheme": "cabify",
+      "iosAppId": "476087442",
+      "androidPackage": "com.cabify.rider",
+      "ride": "cabify:///",
+      "note": "Opens the app, as linked from cabify.com; no documented destination parameter.",
+      "sources": [
+        "https://www.cabify.com/"
+      ]
+    },
+    "careem": {
+      "name": "Careem",
+      "scheme": null,
+      "iosAppId": "592978487",
+      "androidPackage": "com.careem.acma",
+      "ride": null,
+      "sources": [
+        "https://www.careem.com/en-ae/ride/",
+        "https://apps.apple.com/app/id592978487"
+      ]
+    },
+    "gojek": {
+      "name": "Gojek",
+      "scheme": null,
+      "iosAppId": "944875099",
+      "androidPackage": "com.gojek.app",
+      "ride": null,
+      "sources": [
+        "https://www.gojek.com/en-id/goride",
+        "https://apps.apple.com/app/id944875099"
+      ]
+    },
+    "bitaksi": {
+      "name": "BiTaksi",
+      "scheme": null,
+      "iosAppId": "589500723",
+      "androidPackage": "com.bitaksi.musteri",
+      "ride": null,
+      "sources": [
+        "https://bitaksi.com",
+        "https://apps.apple.com/app/id589500723"
+      ]
+    },
+    "letz": {
+      "name": "Letz",
+      "scheme": null,
+      "iosAppId": "1624080667",
+      "androidPackage": null,
+      "ride": null,
+      "sources": [
+        "https://apps.apple.com/md/app/id1624080667",
+        "https://turism.gov.md/en/?p=875"
+      ]
+    },
+    "taxime": {
+      "name": "TaxiMe",
+      "scheme": null,
+      "iosAppId": "744137021",
+      "androidPackage": "com.taxime.client",
+      "ride": null,
+      "sources": [
+        "https://apps.apple.com/bg/app/id744137021"
+      ]
+    }
+  },
+  "countries": {
+    "Algeria": [
+      "indrive"
+    ],
+    "Angola": [
+      "indrive"
+    ],
+    "Argentina": [
+      "cabify",
+      "uber",
+      "indrive"
+    ],
+    "Australia": [
+      "uber"
+    ],
+    "Austria": [
+      "bolt",
+      "uber"
+    ],
+    "Azerbaijan": [
+      "bolt"
+    ],
+    "Bahrain": [
+      "uber"
+    ],
+    "Bangladesh": [
+      "uber",
+      "indrive"
+    ],
+    "Barbados": [
+      "uber"
+    ],
+    "Belgium": [
+      "bolt",
+      "uber"
+    ],
+    "Bolivia": [
+      "uber",
+      "indrive"
+    ],
+    "Botswana": [
+      "indrive"
+    ],
+    "Brazil": [
+      "uber",
+      "indrive"
+    ],
+    "Bulgaria": [
+      "taxime",
+      "bolt"
+    ],
+    "Cambodia": [
+      "grab"
+    ],
+    "Canada": [
+      "lyft",
+      "uber"
+    ],
+    "Chile": [
+      "cabify",
+      "uber",
+      "indrive"
+    ],
+    "Colombia": [
+      "cabify",
+      "uber",
+      "indrive"
+    ],
+    "Costa Rica": [
+      "uber",
+      "indrive"
+    ],
+    "Croatia": [
+      "bolt",
+      "uber"
+    ],
+    "Cyprus": [
+      "bolt",
+      "indrive"
+    ],
+    "Czech Republic": [
+      "bolt",
+      "uber"
+    ],
+    "Denmark": [
+      "bolt",
+      "uber"
+    ],
+    "Dominican Republic": [
+      "uber",
+      "indrive"
+    ],
+    "Ecuador": [
+      "uber",
+      "indrive"
+    ],
+    "Egypt": [
+      "uber",
+      "indrive"
+    ],
+    "El Salvador": [
+      "uber",
+      "indrive"
+    ],
+    "Estonia": [
+      "bolt",
+      "uber"
+    ],
+    "Finland": [
+      "bolt",
+      "uber"
+    ],
+    "France": [
+      "bolt",
+      "uber"
+    ],
+    "Georgia": [
+      "bolt"
+    ],
+    "Germany": [
+      "bolt",
+      "uber"
+    ],
+    "Ghana": [
+      "bolt",
+      "uber",
+      "indrive"
+    ],
+    "Greece": [
+      "bolt",
+      "uber"
+    ],
+    "Guatemala": [
+      "uber",
+      "indrive"
+    ],
+    "Honduras": [
+      "uber",
+      "indrive"
+    ],
+    "Hong Kong": [
+      "uber"
+    ],
+    "Hungary": [
+      "bolt",
+      "uber"
+    ],
+    "India": [
+      "uber",
+      "indrive"
+    ],
+    "Indonesia": [
+      "gojek",
+      "grab",
+      "indrive"
+    ],
+    "Ireland": [
+      "bolt",
+      "uber"
+    ],
+    "Italy": [
+      "bolt",
+      "uber"
+    ],
+    "Jamaica": [
+      "uber",
+      "indrive"
+    ],
+    "Japan": [
+      "uber"
+    ],
+    "Jordan": [
+      "uber"
+    ],
+    "Kazakhstan": [
+      "bolt",
+      "indrive"
+    ],
+    "Kenya": [
+      "bolt",
+      "uber",
+      "indrive"
+    ],
+    "Kuwait": [
+      "uber"
+    ],
+    "Kyrgyzstan": [
+      "indrive"
+    ],
+    "Latvia": [
+      "bolt"
+    ],
+    "Lebanon": [
+      "uber",
+      "indrive"
+    ],
+    "Lithuania": [
+      "bolt",
+      "uber"
+    ],
+    "Luxembourg": [
+      "uber"
+    ],
+    "Madagascar": [
+      "indrive"
+    ],
+    "Malaysia": [
+      "grab",
+      "bolt",
+      "indrive"
+    ],
+    "Malta": [
+      "bolt",
+      "uber"
+    ],
+    "Mexico": [
+      "bolt",
+      "uber",
+      "indrive"
+    ],
+    "Moldova": [
+      "letz",
+      "bolt"
+    ],
+    "Morocco": [
+      "bolt",
+      "indrive"
+    ],
+    "Myanmar": [
+      "grab"
+    ],
+    "Namibia": [
+      "indrive"
+    ],
+    "Nepal": [
+      "uber",
+      "indrive"
+    ],
+    "Netherlands": [
+      "bolt",
+      "uber"
+    ],
+    "New Zealand": [
+      "bolt",
+      "uber"
+    ],
+    "Nicaragua": [
+      "indrive"
+    ],
+    "Nigeria": [
+      "bolt",
+      "uber",
+      "indrive"
+    ],
+    "Norway": [
+      "bolt",
+      "uber"
+    ],
+    "Pakistan": [
+      "indrive"
+    ],
+    "Panama": [
+      "uber",
+      "indrive"
+    ],
+    "Paraguay": [
+      "bolt",
+      "uber",
+      "indrive"
+    ],
+    "Peru": [
+      "cabify",
+      "uber",
+      "indrive"
+    ],
+    "Philippines": [
+      "grab",
+      "indrive"
+    ],
+    "Poland": [
+      "bolt",
+      "uber"
+    ],
+    "Portugal": [
+      "bolt",
+      "uber"
+    ],
+    "Puerto Rico": [
+      "lyft"
+    ],
+    "Qatar": [
+      "uber"
+    ],
+    "Romania": [
+      "bolt",
+      "uber"
+    ],
+    "Saint Lucia": [
+      "uber"
+    ],
+    "Saudi Arabia": [
+      "bolt",
+      "uber",
+      "indrive"
+    ],
+    "Singapore": [
+      "grab"
+    ],
+    "Slovakia": [
+      "bolt",
+      "uber"
+    ],
+    "Slovenia": [
+      "bolt",
+      "uber"
+    ],
+    "South Africa": [
+      "bolt",
+      "uber",
+      "indrive"
+    ],
+    "South Korea": [
+      "uber"
+    ],
+    "Spain": [
+      "cabify",
+      "bolt",
+      "uber"
+    ],
+    "Sri Lanka": [
+      "uber"
+    ],
+    "Sweden": [
+      "bolt",
+      "uber"
+    ],
+    "Switzerland": [
+      "bolt",
+      "uber"
+    ],
+    "Taiwan": [
+      "bolt",
+      "uber"
+    ],
+    "Tanzania": [
+      "bolt",
+      "indrive"
+    ],
+    "Thailand": [
+      "grab",
+      "bolt",
+      "indrive"
+    ],
+    "Tunisia": [
+      "indrive"
+    ],
+    "Turkey": [
+      "bitaksi",
+      "uber",
+      "indrive"
+    ],
+    "Uganda": [
+      "bolt",
+      "uber"
+    ],
+    "Ukraine": [
+      "bolt",
+      "uber",
+      "indrive"
+    ],
+    "United Arab Emirates": [
+      "careem",
+      "bolt",
+      "uber"
+    ],
+    "United Kingdom": [
+      "bolt",
+      "uber"
+    ],
+    "United States": [
+      "lyft",
+      "uber"
+    ],
+    "Uruguay": [
+      "cabify",
+      "uber"
+    ],
+    "Vietnam": [
+      "grab",
+      "indrive"
+    ],
+    "Zimbabwe": [
+      "bolt",
+      "indrive"
+    ]
+  }
+}
