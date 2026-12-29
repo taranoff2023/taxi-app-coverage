@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "lastVerified": "2026-12-05",
-  "about": "Ride-hailing apps by country, as their own official pages list them. Countries are named as in OurAirports (the TRAVIC airport directory). Russian services are excluded everywhere. A country not listed has no confirmed service.",
+  "lastVerified": "2026-12-28",
+  "about": "Ride-hailing apps by country, as their own official pages list them. Countries are named as in OurAirports (the TRAVIC airport directory). Russian services are excluded everywhere. \"cities\": apps of one city only, shown there before those of the country; nowhere else in it. A country not listed has no confirmed service.",
   "services": {
     "uber": {
       "name": "Uber",
@@ -125,12 +125,30 @@
       "ride": null,
       "sources": [
         "https://apps.apple.com/bg/app/id744137021"
+      ],
+      "note": "Sofia only, as its store pages say."
+    },
+    "triumf": {
+      "name": "Triumf Taxi",
+      "scheme": null,
+      "iosAppId": "1637629898",
+      "androidPackage": "com.triumftaxi.app.android",
+      "ride": null,
+      "note": "Varna only: a local licensed operator, the official taxi of Varna Airport. No documented deep link: opens the store page.",
+      "sources": [
+        "https://triumftaxi.com/en",
+        "https://triumftaxi.com/en/tariffs",
+        "https://varna-airport.bg/en/getting-around/taxi",
+        "https://apps.apple.com/bg/app/id1637629898"
       ]
     }
   },
   "countries": {
     "Algeria": [
       "indrive"
+    ],
+    "Andorra": [
+      "uber"
     ],
     "Angola": [
       "indrive"
@@ -151,6 +169,7 @@
       "bolt"
     ],
     "Bahrain": [
+      "careem",
       "uber"
     ],
     "Bangladesh": [
@@ -174,10 +193,6 @@
     "Brazil": [
       "uber",
       "indrive"
-    ],
-    "Bulgaria": [
-      "taxime",
-      "bolt"
     ],
     "Cambodia": [
       "grab"
@@ -225,6 +240,7 @@
       "indrive"
     ],
     "Egypt": [
+      "careem",
       "uber",
       "indrive"
     ],
@@ -284,6 +300,9 @@
       "grab",
       "indrive"
     ],
+    "Iraq": [
+      "careem"
+    ],
     "Ireland": [
       "bolt",
       "uber"
@@ -300,10 +319,10 @@
       "uber"
     ],
     "Jordan": [
+      "careem",
       "uber"
     ],
     "Kazakhstan": [
-      "bolt",
       "indrive"
     ],
     "Kenya": [
@@ -312,6 +331,7 @@
       "indrive"
     ],
     "Kuwait": [
+      "careem",
       "uber"
     ],
     "Kyrgyzstan": [
@@ -329,6 +349,9 @@
       "uber"
     ],
     "Luxembourg": [
+      "uber"
+    ],
+    "Macau": [
       "uber"
     ],
     "Madagascar": [
@@ -353,7 +376,9 @@
       "bolt"
     ],
     "Morocco": [
+      "careem",
       "bolt",
+      "uber",
       "indrive"
     ],
     "Myanmar": [
@@ -379,7 +404,6 @@
     ],
     "Nigeria": [
       "bolt",
-      "uber",
       "indrive"
     ],
     "Norway": [
@@ -416,7 +440,8 @@
       "uber"
     ],
     "Puerto Rico": [
-      "lyft"
+      "lyft",
+      "uber"
     ],
     "Qatar": [
       "uber"
@@ -429,19 +454,20 @@
       "uber"
     ],
     "Saudi Arabia": [
+      "careem",
       "bolt",
       "uber",
       "indrive"
     ],
     "Singapore": [
-      "grab"
+      "grab",
+      "gojek"
     ],
     "Slovakia": [
       "bolt",
       "uber"
     ],
     "Slovenia": [
-      "bolt",
       "uber"
     ],
     "South Africa": [
@@ -490,8 +516,7 @@
       "indrive"
     ],
     "Uganda": [
-      "bolt",
-      "uber"
+      "bolt"
     ],
     "Ukraine": [
       "bolt",
@@ -523,5 +548,18 @@
       "bolt",
       "indrive"
     ]
+  },
+  "cities": {
+    "Bulgaria": {
+      "Golden Sands": [
+        "triumf"
+      ],
+      "Sofia": [
+        "taxime"
+      ],
+      "Varna": [
+        "triumf"
+      ]
+    }
   }
 }
