@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastVerified": "2026-12-28",
+  "lastVerified": "2026-12-29",
   "about": "Ride-hailing apps by country, as their own official pages list them. Countries are named as in OurAirports (the TRAVIC airport directory). Russian services are excluded everywhere. \"cities\": apps of one city only, shown there before those of the country; nowhere else in it. A country not listed has no confirmed service.",
   "services": {
     "uber": {
@@ -12,6 +12,10 @@
       "sources": [
         "https://developer.uber.com/docs/riders/ride-requests/tutorials/deep-links/introduction",
         "https://www.uber.com/global/en/cities/"
+      ],
+      "links": [
+        "uber://?action=setPickup&pickup=my_location&dropoff%5Blatitude%5D={lat}&dropoff%5Blongitude%5D={lon}&dropoff%5Bnickname%5D={name}&dropoff%5Bformatted_address%5D={address}",
+        "uber://?action=setPickup&pickup=my_location&dropoff%5Bformatted_address%5D={address}"
       ]
     },
     "bolt": {
@@ -24,6 +28,10 @@
       "sources": [
         "https://bolt.eu/en/cities/",
         "https://apps.apple.com/app/id675033630"
+      ],
+      "links": [
+        "taxify://action/bookaride?pickup=my_location&dropoff_latitude={lat}&dropoff_longitude={lon}&dropoff_title={name}",
+        "taxify://"
       ]
     },
     "grab": {
@@ -36,6 +44,10 @@
       "sources": [
         "https://www.grab.com/sg/transport/",
         "https://www.grab.com/sg/locations/"
+      ],
+      "links": [
+        "grab://open?screenType=BOOKING&dropOffLatitude={lat}&dropOffLongitude={lon}&dropOffAddress={name}",
+        "grab://open?screenType=BOOKING"
       ]
     },
     "indrive": {
@@ -48,6 +60,10 @@
       "sources": [
         "https://indrive.com/en/help/about-indrive/where-is-indrive-available",
         "https://indrive.com/en/company"
+      ],
+      "links": [
+        "indriver://open/client/appcity",
+        "https://indrive.com/app/"
       ]
     },
     "lyft": {
@@ -60,6 +76,10 @@
       "sources": [
         "https://github.com/lyft/lyft-iOS-sdk/blob/master/Sources/LyftUI/LyftDeepLink.swift",
         "https://www.lyft.com/rider/cities"
+      ],
+      "links": [
+        "lyft://ridetype?id=lyft&destination%5Blatitude%5D={lat}&destination%5Blongitude%5D={lon}",
+        "lyft://ridetype?id=lyft"
       ]
     },
     "cabify": {
@@ -71,6 +91,10 @@
       "note": "Opens the app, as linked from cabify.com; no documented destination parameter.",
       "sources": [
         "https://www.cabify.com/"
+      ],
+      "links": [
+        "cabify://cabify/journey?json=%7B%22stops%22%3A%5B%7B%22loc%22%3A%22current%22%7D%2C%7B%22loc%22%3A%7B%22latitude%22%3A{lat}%2C%22longitude%22%3A{lon}%7D%2C%22name%22%3A%22{name}%22%7D%5D%7D",
+        "cabify:///"
       ]
     },
     "careem": {
@@ -82,6 +106,10 @@
       "sources": [
         "https://www.careem.com/en-ae/ride/",
         "https://apps.apple.com/app/id592978487"
+      ],
+      "links": [
+        "https://www.careem.com/en-ae/ride/",
+        "careem://"
       ]
     },
     "gojek": {
@@ -93,6 +121,9 @@
       "sources": [
         "https://www.gojek.com/en-id/goride",
         "https://apps.apple.com/app/id944875099"
+      ],
+      "links": [
+        "gojek://home"
       ]
     },
     "bitaksi": {
@@ -104,18 +135,22 @@
       "sources": [
         "https://bitaksi.com",
         "https://apps.apple.com/app/id589500723"
+      ],
+      "links": [
+        "bitaksi://"
       ]
     },
     "letz": {
       "name": "Letz",
       "scheme": null,
       "iosAppId": "1624080667",
-      "androidPackage": null,
+      "androidPackage": "md.letz.client",
       "ride": null,
       "sources": [
         "https://apps.apple.com/md/app/id1624080667",
         "https://turism.gov.md/en/?p=875"
-      ]
+      ],
+      "links": []
     },
     "taxime": {
       "name": "TaxiMe",
@@ -126,7 +161,10 @@
       "sources": [
         "https://apps.apple.com/bg/app/id744137021"
       ],
-      "note": "Sofia only, as its store pages say."
+      "note": "Sofia only, as its store pages say.",
+      "links": [
+        "https://taxime.to/app-open"
+      ]
     },
     "triumf": {
       "name": "Triumf Taxi",
@@ -140,6 +178,9 @@
         "https://triumftaxi.com/en/tariffs",
         "https://varna-airport.bg/en/getting-around/taxi",
         "https://apps.apple.com/bg/app/id1637629898"
+      ],
+      "links": [
+        "com.triumftaxi.ios://"
       ]
     }
   },
